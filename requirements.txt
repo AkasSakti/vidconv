@@ -1,6 +1,9 @@
+streamlit
 streamlit-webrtc
 opencv-python-headless
 ultralytics
+numpy
 pandas
 Pillow
 PyYAML
+av
